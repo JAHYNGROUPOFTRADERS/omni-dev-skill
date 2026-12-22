@@ -630,5 +630,613 @@
     "group": "code-intelligence",
     "description": "Publish the project's knowledge graph to Understand Anything Cloud to share it with a team or publicly",
     "chars": 2599
+  },
+  {
+    "slug": "gsd-add-tests",
+    "name": "gsd-add-tests",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Generate tests for a completed phase based on UAT criteria and implementation",
+    "chars": 1094
+  },
+  {
+    "slug": "gsd-ai-integration-phase",
+    "name": "gsd-ai-integration-phase",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Generate an AI-SPEC.md design contract for phases that involve building AI systems.",
+    "chars": 1073
+  },
+  {
+    "slug": "gsd-audit-fix",
+    "name": "gsd-audit-fix",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Autonomous audit-to-fix pipeline \u2014 find issues, classify, fix, test, commit",
+    "chars": 792
+  },
+  {
+    "slug": "gsd-audit-milestone",
+    "name": "gsd-audit-milestone",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Audit milestone completion against original intent before archiving",
+    "chars": 1217
+  },
+  {
+    "slug": "gsd-audit-uat",
+    "name": "gsd-audit-uat",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Cross-phase audit of all outstanding UAT and verification items",
+    "chars": 864
+  },
+  {
+    "slug": "gsd-autonomous",
+    "name": "gsd-autonomous",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Run all remaining phases autonomously \u2014 discuss\u2192plan\u2192execute per phase",
+    "chars": 2544
+  },
+  {
+    "slug": "gsd-autopause",
+    "name": "gsd-autopause",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Show or drive autopause: status, request a pause now, keep this session, recent records",
+    "chars": 3021
+  },
+  {
+    "slug": "gsd-capture",
+    "name": "gsd-capture",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Capture ideas, tasks, notes, and seeds to their destination",
+    "chars": 3043
+  },
+  {
+    "slug": "gsd-cleanup",
+    "name": "gsd-cleanup",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Archive accumulated phase directories from completed milestones",
+    "chars": 497
+  },
+  {
+    "slug": "gsd-code-review",
+    "name": "gsd-code-review",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Review source files changed during a phase for bugs, security issues, and code quality problems",
+    "chars": 4802
+  },
+  {
+    "slug": "gsd-complete-milestone",
+    "name": "gsd-complete-milestone",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Archive completed milestone and prepare for next version",
+    "chars": 5077
+  },
+  {
+    "slug": "gsd-config",
+    "name": "gsd-config",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Configure GSD settings \u2014 workflow toggles, advanced knobs, integrations, and model profile",
+    "chars": 2447
+  },
+  {
+    "slug": "gsd-debug",
+    "name": "gsd-debug",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Systematic debugging with persistent state across context resets",
+    "chars": 1738
+  },
+  {
+    "slug": "gsd-discuss-phase",
+    "name": "gsd-discuss-phase",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Gather phase context through adaptive questioning before planning.",
+    "chars": 5658
+  },
+  {
+    "slug": "gsd-docs-update",
+    "name": "gsd-docs-update",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Generate or update project documentation verified against the codebase",
+    "chars": 2204
+  },
+  {
+    "slug": "gsd-eval-review",
+    "name": "gsd-eval-review",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Audit an executed AI phase's evaluation coverage and produce an EVAL-REVIEW.md remediation plan.",
+    "chars": 767
+  },
+  {
+    "slug": "gsd-execute-phase",
+    "name": "gsd-execute-phase",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "SDD phase execution \u2014 execute all plans in a phase with dependency-aware wave parallelization",
+    "chars": 3086
+  },
+  {
+    "slug": "gsd-explore",
+    "name": "gsd-explore",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Socratic ideation and idea routing \u2014 think through ideas before committing to plans",
+    "chars": 498
+  },
+  {
+    "slug": "gsd-extract-learnings",
+    "name": "gsd-extract-learnings",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Extract decisions, lessons, patterns, and surprises from completed phase artifacts",
+    "chars": 682
+  },
+  {
+    "slug": "gsd-fast",
+    "name": "gsd-fast",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Execute a trivial task inline \u2014 no subagents, no planning overhead",
+    "chars": 823
+  },
+  {
+    "slug": "gsd-forensics",
+    "name": "gsd-forensics",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Post-mortem investigation for failed GSD workflows \u2014 diagnoses what went wrong.",
+    "chars": 2314
+  },
+  {
+    "slug": "gsd-graphify",
+    "name": "gsd-graphify",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Build, query, and inspect the project knowledge graph in .planning/graphs/",
+    "chars": 22494
+  },
+  {
+    "slug": "gsd-health",
+    "name": "gsd-health",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Diagnose planning directory health and optionally repair issues",
+    "chars": 1234
+  },
+  {
+    "slug": "gsd-help",
+    "name": "gsd-help",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Show available GSD commands and usage guide",
+    "chars": 958
+  },
+  {
+    "slug": "gsd-import",
+    "name": "gsd-import",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Ingest external plans with conflict detection against project decisions before writing anything.",
+    "chars": 4163
+  },
+  {
+    "slug": "gsd-inbox",
+    "name": "gsd-inbox",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Triage and review open GitHub issues and PRs against project templates and contribution guidelines.",
+    "chars": 1257
+  },
+  {
+    "slug": "gsd-ingest-docs",
+    "name": "gsd-ingest-docs",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Bootstrap or merge a .planning/ setup from existing ADRs, PRDs, SPECs, and docs in a repo.",
+    "chars": 2037
+  },
+  {
+    "slug": "gsd-manager",
+    "name": "gsd-manager",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Interactive command center for managing multiple phases from one terminal",
+    "chars": 1708
+  },
+  {
+    "slug": "gsd-map-codebase",
+    "name": "gsd-map-codebase",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Analyze codebase with parallel mapper agents to produce .planning/codebase/ documents",
+    "chars": 3686
+  },
+  {
+    "slug": "gsd-mempalace-capture",
+    "name": "gsd-mempalace-capture",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "File a phase artifact into MemPalace; mirror decision facts into its temporal KG",
+    "chars": 7714
+  },
+  {
+    "slug": "gsd-mempalace-recall",
+    "name": "gsd-mempalace-recall",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Recall decisions, patterns, and surprises from MemPalace before planning",
+    "chars": 5680
+  },
+  {
+    "slug": "gsd-milestone-summary",
+    "name": "gsd-milestone-summary",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Generate a comprehensive project summary from milestone artifacts for team onboarding and review",
+    "chars": 1887
+  },
+  {
+    "slug": "gsd-mvp-phase",
+    "name": "gsd-mvp-phase",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Plan a phase as a vertical MVP slice \u2014 user story, SPIDR splitting, then plan-phase",
+    "chars": 1672
+  },
+  {
+    "slug": "gsd-new-milestone",
+    "name": "gsd-new-milestone",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Start a new milestone cycle \u2014 update PROJECT.md and route to requirements",
+    "chars": 1790
+  },
+  {
+    "slug": "gsd-new-project",
+    "name": "gsd-new-project",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Initialize a new project with deep context gathering and PROJECT.md",
+    "chars": 1510
+  },
+  {
+    "slug": "gsd-next",
+    "name": "gsd-next",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Smart entry \u2014 detect project state and route to the right next GSD action.",
+    "chars": 989
+  },
+  {
+    "slug": "gsd-ns-context",
+    "name": "gsd-ns-context",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "codebase intel | map graphify docs learnings mempalace",
+    "chars": 942
+  },
+  {
+    "slug": "gsd-ns-ideate",
+    "name": "gsd-ns-ideate",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "exploration capture | explore sketch spike spec capture",
+    "chars": 845
+  },
+  {
+    "slug": "gsd-ns-manage",
+    "name": "gsd-ns-manage",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "config workspace | workstreams thread update ship inbox",
+    "chars": 1396
+  },
+  {
+    "slug": "gsd-ns-project",
+    "name": "gsd-ns-project",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "project lifecycle | milestones audits summary",
+    "chars": 1012
+  },
+  {
+    "slug": "gsd-ns-review",
+    "name": "gsd-ns-review",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "quality gates | code review debug audit security eval ui",
+    "chars": 1079
+  },
+  {
+    "slug": "gsd-ns-workflow",
+    "name": "gsd-ns-workflow",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "workflow | discuss plan execute verify phase progress",
+    "chars": 1633
+  },
+  {
+    "slug": "gsd-onboard",
+    "name": "gsd-onboard",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Guide existing codebase onboarding through mapping, doc ingest, and planning setup",
+    "chars": 1563
+  },
+  {
+    "slug": "gsd-pause-work",
+    "name": "gsd-pause-work",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Create context handoff when pausing work mid-phase",
+    "chars": 1593
+  },
+  {
+    "slug": "gsd-phase",
+    "name": "gsd-phase",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Multi-phase management \u2014 add, insert, remove, or edit phases in ROADMAP.md (roadmap phase CRUD)",
+    "chars": 2504
+  },
+  {
+    "slug": "gsd-plan-phase",
+    "name": "gsd-plan-phase",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Create detailed phase plan (PLAN.md) with verification loop",
+    "chars": 4089
+  },
+  {
+    "slug": "gsd-plan-review-convergence",
+    "name": "gsd-plan-review-convergence",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Cross-AI plan convergence - replan until review concerns are resolved.",
+    "chars": 3782
+  },
+  {
+    "slug": "gsd-pr-branch",
+    "name": "gsd-pr-branch",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Create a clean PR branch by filtering out .planning/ commits \u2014 ready for code review",
+    "chars": 667
+  },
+  {
+    "slug": "gsd-profile-user",
+    "name": "gsd-profile-user",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Generate developer behavioral profile and create Claude-discoverable artifacts",
+    "chars": 1594
+  },
+  {
+    "slug": "gsd-progress",
+    "name": "gsd-progress",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Check progress, advance workflow, or dispatch freeform intent \u2014 the unified GSD situational command",
+    "chars": 2928
+  },
+  {
+    "slug": "gsd-quick",
+    "name": "gsd-quick",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Execute a quick task with GSD guarantees (atomic commits, state tracking) but skip optional agents",
+    "chars": 7326
+  },
+  {
+    "slug": "gsd-quick-batch",
+    "name": "gsd-quick-batch",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Batch several `/gsd-quick`-shaped tasks together \u2014 planned, dispatched, and merged as one run",
+    "chars": 5504
+  },
+  {
+    "slug": "gsd-resume-work",
+    "name": "gsd-resume-work",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Resume work from previous session with full context restoration",
+    "chars": 658
+  },
+  {
+    "slug": "gsd-review",
+    "name": "gsd-review",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Request cross-AI peer review of phase plans from external AI CLIs",
+    "chars": 1978
+  },
+  {
+    "slug": "gsd-review-backlog",
+    "name": "gsd-review-backlog",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Review and promote backlog items to active milestone",
+    "chars": 2231
+  },
+  {
+    "slug": "gsd-secure-phase",
+    "name": "gsd-secure-phase",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Retroactively verify threat mitigations for a completed phase",
+    "chars": 766
+  },
+  {
+    "slug": "gsd-settings",
+    "name": "gsd-settings",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Configure GSD workflow toggles and model profile",
+    "chars": 694
+  },
+  {
+    "slug": "gsd-ship",
+    "name": "gsd-ship",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Create PR, run review, and prepare for merge after verification passes",
+    "chars": 640
+  },
+  {
+    "slug": "gsd-sketch",
+    "name": "gsd-sketch",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Sketch UI/design ideas with throwaway HTML mockups, or propose what to sketch next (frontier mode)",
+    "chars": 2058
+  },
+  {
+    "slug": "gsd-spec-phase",
+    "name": "gsd-spec-phase",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Clarify WHAT a phase delivers with ambiguity scoring; produces a SPEC.md before discuss-phase.",
+    "chars": 2243
+  },
+  {
+    "slug": "gsd-spike",
+    "name": "gsd-spike",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Spike an idea through experiential exploration, or propose what to spike next (frontier mode)",
+    "chars": 1844
+  },
+  {
+    "slug": "gsd-stats",
+    "name": "gsd-stats",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Display project statistics \u2014 phases, plans, requirements, git metrics, and timeline",
+    "chars": 316
+  },
+  {
+    "slug": "gsd-surface",
+    "name": "gsd-surface",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Toggle which skills are surfaced \u2014 apply a profile, list, or disable a cluster without reinstall",
+    "chars": 8034
+  },
+  {
+    "slug": "gsd-thread",
+    "name": "gsd-thread",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Manage persistent context threads for cross-session work",
+    "chars": 555
+  },
+  {
+    "slug": "gsd-ui-phase",
+    "name": "gsd-ui-phase",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Generate UI design contract (UI-SPEC.md) for frontend phases",
+    "chars": 732
+  },
+  {
+    "slug": "gsd-ui-review",
+    "name": "gsd-ui-review",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Retroactive 6-pillar visual audit of implemented frontend code",
+    "chars": 710
+  },
+  {
+    "slug": "gsd-ultraplan-phase",
+    "name": "gsd-ultraplan-phase",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "[BETA] Offload plan phase to Claude Code's ultraplan cloud; review in browser and import back.",
+    "chars": 937
+  },
+  {
+    "slug": "gsd-undo",
+    "name": "gsd-undo",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Safe git revert. Roll back phase or plan commits using the phase manifest with dependency checks.",
+    "chars": 904
+  },
+  {
+    "slug": "gsd-update",
+    "name": "gsd-update",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Update GSD to latest version with changelog display",
+    "chars": 2891
+  },
+  {
+    "slug": "gsd-validate-phase",
+    "name": "gsd-validate-phase",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Retroactively audit and fill Nyquist validation gaps for a completed phase",
+    "chars": 789
+  },
+  {
+    "slug": "gsd-verify-work",
+    "name": "gsd-verify-work",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Validate built features through conversational UAT",
+    "chars": 1249
+  },
+  {
+    "slug": "gsd-workspace",
+    "name": "gsd-workspace",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Manage GSD workspaces \u2014 create, list, or remove isolated workspace environments",
+    "chars": 1948
+  },
+  {
+    "slug": "gsd-workstreams",
+    "name": "gsd-workstreams",
+    "suite": "gsd-core",
+    "group": "gsd-core",
+    "description": "Manage parallel workstreams \u2014 list, create, switch, status, progress, complete, and resume",
+    "chars": 2040
+  },
+  {
+    "slug": "nvidia-skill-finder",
+    "name": "nvidia-skill-finder",
+    "suite": "nvidia-skill-finder",
+    "group": "specialist-tools",
+    "description": "Use for NVIDIA-related requests where an NVIDIA skill might help, even if the user did not ask for a skill. Trigger on NVIDIA products, hardware, software, SDKs, GPUs, Jetson/JetPack/L4T/BSP/SDK Manager/driver/flashing/setup, CUDA, NIM, NeMo, Omniverse/OpenUSD/SimReady, Isaac, RAPIDS/cuDF, cuPyNumeric, cuOpt, Dynamo, Holoscan, TensorRT, DeepStream, VSS, TAO, NGC/NVCF. Do not use for generic non-NVIDIA route, optimize, deploy, AI, video, data, or infrastructure tasks.",
+    "chars": 8263
+  },
+  {
+    "slug": "reverse-engineer-anything",
+    "name": "reverse-engineer-anything",
+    "suite": "reverse-engineer-anything",
+    "group": "specialist-tools",
+    "description": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or requested runtime evidence to explain features, compare versions, decompile code, or guide a reconstruction. Skip REA for ordinary source-repository architecture analysis.",
+    "chars": 38446
+  },
+  {
+    "slug": "skillevaluator",
+    "name": "skillevaluator",
+    "suite": "skillevaluator",
+    "group": "specialist-tools",
+    "description": "Run and interpret SkillEvaluator for agent skills. Use for any skill benchmark or eval - validating or scoring a SKILL.md, writing evals.json test cases or evals config, explaining benchmark reports, verdicts and exit codes, or gating skills in CI.",
+    "chars": 18377
   }
 ]
