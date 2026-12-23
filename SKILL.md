@@ -1,11 +1,11 @@
 ---
 name: omni-dev-skill
-description: Use when working on software engineering, architecture, planning, spec-driven phase loops (GSD Core), debugging, TDD, UI/UX, accessibility, security, performance, CI/CD, git workflows, Cloudflare Workers/Agents/Zero Trust, Rust/Python/TypeScript reliability, codebase knowledge graphs, reverse engineering (REA), skill benchmarking (SkillEvaluator), or NVIDIA SDK discovery across any project.
+description: Use when working on software engineering, architecture, planning, spec-driven phase loops (GSD Core), multi-agent ECC workflows/councils/evals, debugging, TDD, UI/UX, accessibility, security, performance, CI/CD, git workflows, Cloudflare Workers/Agents/Zero Trust, Rust/Python/TypeScript reliability, codebase knowledge graphs, reverse engineering (REA), skill benchmarking (SkillEvaluator), or NVIDIA SDK discovery across any project.
 ---
 
 # Omni Dev Skill
 
-A single unified AI engineering skill combining **9 skill suites** (**155 entries / 154 unique skills**) into one progressive-disclosure router.
+A single unified AI engineering skill combining **10 skill suites** (**209 entries / 208 unique skills**) into one progressive-disclosure router.
 
 > **How to use:** Do **not** load every reference file at once. Match the user's task to the right module below, read only the relevant section(s) of that file, and follow those instructions directly.
 
@@ -16,6 +16,7 @@ A single unified AI engineering skill combining **9 skill suites** (**155 entrie
 | Task / Trigger | Reference Module | Suites Included | Count |
 |----------------|------------------|-----------------|-------|
 | Spec-driven 5-step phase loop (Discuss → Plan → Execute → Verify → Ship), milestones, quick tasks, audits, AI evals, UI review, graphify, mempalace, workstreams, namespace routers | [references/gsd-core.md](references/gsd-core.md) | `gsd-core` | 73 |
+| Multi-agent councils, eval harnesses, testing/verification loops, continuous learning, unified memory, context budget, strategic compaction, code tours, production/click-path audits, hookify rules, skill authoring/compliance | [references/ecc-skills.md](references/ecc-skills.md) | `ecc` | 54 |
 | Ideas, specs, PRDs, planning, API design, frontend UI, accessibility, TDD, debugging, code review, simplification, security, performance, observability, CI/CD, git, migrations, docs/ADRs, launch | [references/engineering-lifecycle.md](references/engineering-lifecycle.md) | `agent-skills` | 26 |
 | Cloudflare Workers, Wrangler, `cf` CLI, Agents SDK, Durable Objects, R2/Basin Iceberg & SQL, K2 Streams, Sandbox SDK, Turnstile, Email Service, Gateway Workers, Cloudflare One / Zero Trust, Next.js/frameworks on Workers, web perf & profiling | [references/cloudflare-edge.md](references/cloudflare-edge.md) | `cloudflare` | 22 |
 | Brainstorming, writing/executing plans, parallel subagents, git worktrees, finishing branches, systematic debugging, TDD (superpowers edition), code review protocols, writing skills, verification gates | [references/superpowers-workflows.md](references/superpowers-workflows.md) | `superpowers` | 15 |
